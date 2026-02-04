@@ -1,0 +1,25 @@
+{
+  "staff": [
+    {
+      "name": "abin",
+      "age": 99,
+      "previousClub": "india",
+      "currentClub": "35000",
+      "id": 2
+    },
+    {
+      "name": "shijin",
+      "age": 32,
+      "previousClub": "THAMILNADU",
+      "currentClub": "28000",
+      "id": 3
+    },
+    {
+      "name": "akhil",
+      "age": 22,
+      "previousClub": "kannur",
+      "currentClub": "35000",
+      "id": 4
+    }
+  ]
+}
